@@ -1,0 +1,13 @@
+name: minimal_rag_env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - streamlit
+  - llama-index
+  - openai
+  - python-dotenv
+  - trafilatura
+  - playwright
+  - pip
